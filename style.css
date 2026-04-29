@@ -449,6 +449,12 @@ h4 {
     color: var(--primary-color);
 }
 
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
 .contact-label {
     display: block;
     font-size: 0.85rem;
@@ -461,6 +467,8 @@ h4 {
 .contact-value {
     color: var(--text-primary);
     font-weight: 600;
+    overflow-wrap: anywhere;
+    word-break: break-word;
 }
 
 /* Footer */
